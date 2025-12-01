@@ -1,0 +1,51 @@
+"""
+Archivo __init__.py para el paquete config
+"""
+
+from .settings import (
+    GRID_SIZE,
+    NUM_TRACTORES,
+    NUM_OBSTACULOS,
+    ALPHA,
+    GAMMA,
+    EPSILON,
+    Q_INIT,
+    BONUS_NO_VISITADA,
+    PENALIZACION_VISITAS,
+    R_CELDA_NUEVA,
+    R_CELDA_VISITADA,
+    R_VECINO_LIBRE,
+    R_COLISION,
+    COSTO_CELDA_COSECHADA,
+    COSTO_CELDA_RESERVADA,
+    MAX_PASOS_ENTRENAMIENTO,
+    API_HOST,
+    API_PORT,
+    API_TITLE,
+    API_DESCRIPTION,
+    API_VERSION,
+)
+
+__all__ = [
+    "GRID_SIZE",
+    "NUM_TRACTORES",
+    "NUM_OBSTACULOS",
+    "ALPHA",
+    "GAMMA",
+    "EPSILON",
+    "Q_INIT",
+    "BONUS_NO_VISITADA",
+    "PENALIZACION_VISITAS",
+    "R_CELDA_NUEVA",
+    "R_CELDA_VISITADA",
+    "R_VECINO_LIBRE",
+    "R_COLISION",
+    "COSTO_CELDA_COSECHADA",
+    "COSTO_CELDA_RESERVADA",
+    "MAX_PASOS_ENTRENAMIENTO",
+    "API_HOST",
+    "API_PORT",
+    "API_TITLE",
+    "API_DESCRIPTION",
+    "API_VERSION",
+]
